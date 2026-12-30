@@ -1,11 +1,13 @@
 # sfdep (development version)
 
-- New `plot_ehsa_map()` and `plot_ehsa_trend()` map the classifications of `emerging_hotspot_analysis()` and show the local Gi* over time.
+- `nb_union()` no longer keeps the no-neighbor `0` next to real neighbors.
+- `emerging_hotspot_analysis()` now returns each result next to the right location when the geometry is not sorted by location ID.
 - `complete_spacetime_cube()` no longer breaks grouped data (#40).
 - **Breaking change:** `local_gstar()` and `local_gstar_perm()` now error when `self.included` is missing or not `TRUE` on `nb` instead of silently adding self and recalculating weights (#16).
 - Adds a hex sticker (#62)
 - Fixes bug with cli and closes #49
 - Replace deprecated igraph functions (`get.adjlist()`, `get.adjedgelist()`, `get.edge.attribute()`) in `node_get_*()` with `as_adj_list()`, `as_adj_edge_list()`, and `edge_attr()`.
+- New `plot_ehsa_map()` and `plot_ehsa_trend()` map the classifications of `emerging_hotspot_analysis()` and show the local Gi* over time.
 
 # sfdep 0.2.4
 
